@@ -1,4 +1,5 @@
 ### DATE: 
+Week Ending 14 June
 ### Objectives:
 Core and Completion
 ### Due Date:
