@@ -1,5 +1,3 @@
-***
-
 ### DATE:
 Week Ending 5 June 
 ### Objectives:
