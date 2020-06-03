@@ -13,6 +13,6 @@ AVC Plan
 ### Tasks:
 All: Complete AVC plan
 * Lucy - Finish the written plan and edit it, put all the wiki stuff on the plan doc
-* Stephen - Find Arthurs Github
+* Stephen - Find Arthurs Github. Email and ask what exactly does the plan need to have.
 * Liam - Help Toby sort SFML. 
 * Toby - Email Arthur, sort SFML
