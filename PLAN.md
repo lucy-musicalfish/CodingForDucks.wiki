@@ -7,19 +7,19 @@
 ***
 
 ## Team Members & Contact Info:
-Lucy Carver, 0273115725, carverlucy1@myvuw.ac.nz
+Lucy Carver, 0273115725, carverlucy1@myvuw.ac.nz , ID: 300439983
 
 ***
 
-Liam Hurren, 0210366176, hurrenliam@myvuw.ac.nz
+Liam Hurren, 0210366176, hurrenliam@myvuw.ac.nz , ID: 
 
 ***
 
-Stephen Thessman, 0277774033, thessmstep@myvuw.ac.nz
+Stephen Thessman, 0277774033, thessmstep@myvuw.ac.nz , ID: 300539537
 
 ***
 
-Toby Balls, 0211527242, ballstoby@myvuw.ac.nz
+Toby Balls, 0211527242, ballstoby@myvuw.ac.nz , ID: 
 
 ## Communication Tool:
 Discord, Github
