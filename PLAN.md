@@ -25,11 +25,11 @@ Toby Balls, 0211527242, ballstoby@myvuw.ac.nz , ID: 300494308
 Discord, Github
 
 ## Roles:
-Lucy - Project Manager (organising team meetings, reporting regularly on progress
+Lucy - Project Manager (organising team meetings, reporting regularly on progress)
 
 ***
 
-Stephen - Software Architect (writing core code and extending functionality
+Stephen - Software Architect (writing core code and extending functionality)
 
 ***
 
