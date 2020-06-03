@@ -15,7 +15,7 @@ Liam Hurren, 0210366176, hurrenliam@myvuw.ac.nz
 
 ***
 
-Stephen Thessman, 0277774033,
+Stephen Thessman, 0277774033, thessmstep@myvuw.ac.nz
 
 ***
 
