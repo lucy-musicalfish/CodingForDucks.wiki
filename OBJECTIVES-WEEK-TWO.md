@@ -8,7 +8,8 @@ Core and Completion
 Core Code
 ### Conflicts:
 ### Tasks:
+Video Meeting: Monday Wednesday Friday 1pm
 * Lucy - 
-* Liam -
+* Liam - 
 * Stephen - 
 * Toby - 
