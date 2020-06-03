@@ -11,15 +11,15 @@ Lucy Carver, 0273115725, carverlucy1@myvuw.ac.nz
 
 ***
 
-Liam
+Liam Hurren, 0210366176, hurrenliam@myvuw.ac.nz
 
 ***
 
-Stephen
+Stephen Thessman, 0277774033,
 
 ***
 
-Toby
+Toby Balls, 0211527242, ballstoby@myvuw.ac.nz
 
 ## Communication Tool:
 Discord, Github
