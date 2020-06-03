@@ -1,6 +1,6 @@
 Welcome to the CodingForDucks wiki!
 
-Please don't edit this wiki, or any of the pages. The formatting is bugging me, so I'm setting it up weirdly. 
+Please don't edit any pages not created by you, The formatting is bugging me, so I'm setting it up weirdly. 
 
 ***
 The plan doc will be updated accordingly (so that the markers have it all in one place), but the wiki is where I will make initial changes. Each wiki page will have info about each of the goals/deadlines to be aware of. 
