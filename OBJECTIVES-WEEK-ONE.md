@@ -12,7 +12,7 @@ AVC Plan
 * ENGR121 Lab 3 Due 5 June
 ### Tasks:
 All: Complete AVC plan
-* Lucy - Finish the written plan and edit it
-* Stephen - 
-* Liam -
+* Lucy - Finish the written plan and edit it, put all the wiki stuff on the plan doc
+* Stephen - Find Arthurs Github
+* Liam - Help Toby sort SFML. 
 * Toby - Email Arthur, sort SFML
