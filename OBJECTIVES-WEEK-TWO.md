@@ -9,7 +9,7 @@ Core Code
 ### Conflicts:
 ### Tasks:
 Video Meeting: Monday Wednesday Friday 1pm
-* Lucy - 
+* Lucy - Updating progress on github and wiki
 * Liam - 
 * Stephen - 
 * Toby - 
