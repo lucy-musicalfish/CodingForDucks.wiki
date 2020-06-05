@@ -1,3 +1,18 @@
+Personal log of what I do
+
+Until we get a file for actually storaging what we have done so I don't forget
+---------------------------------------------------------------------------
+|Date  |Start Time | End Time | Duration | What I did        | Resolution |
+---------------------------------------------------------------------------
+|3/6/20|2:30pm     |3:00pm    |0.5 hours |Updated the read me|-none-      |
+---------------------------------------------------------------------------
+|4/6/20|11:00am    |12:00pm   |1 hours   |Tried getting SFML |Failed      |
+---------------------------------------------------------------------------
+|4/6/20|5:00pm     |10:00pm   |5 hours   |Tried getting SFML to work along with tutor help| failed bad unknown reason why won't work|****
+---------------------------------------------------------------------------
+|5/6/20|11:00am    |2:30pm    |3.5 hours |Finally got SFML to work. Had Lecturer help|Turns out antivirus was the trouble|
+---------------------------------------------------------------------------
+
 Installing SFML:
 
 Trial and error. Found that avc_server and avc_robot had everything you needed to run the thing AAAAAAAHHHHH.
