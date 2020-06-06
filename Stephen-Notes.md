@@ -12,6 +12,8 @@ Until we get a file for actually storaging what we have done so I don't forget
 ---------------------------------------------------------------------------
 |5/6/20|11:00am    |2:30pm    |3.5 hours |Finally got SFML to work. Had Lecturer help|Turns out antivirus was the trouble|
 ---------------------------------------------------------------------------
+|6/6/20|10:00pm    |11:00pm   |1 hour    |Was trying to get server to allow which map to run| Was able to get server3.cpp to allow user to change the map|
+---------------------------------------------------------------------------
 
 Installing SFML:
 
@@ -23,3 +25,7 @@ So long as we have the SFML downloaded from website for our bit verson and geany
 **REASONS WHY SERVER3.CPP DID NOT WORK:**
 
 When launching the server3.cpp from geany it would run but then when ctr + c in terminal window. The server3.exe would disappear. Turns out the antivirus I have installed was auto-quarantining the server3.exe file. This lead to geany being unable to create a new file with the same name. I solved this by going into my antivirus and restoring and adding an exception for server3.exe. This is the only file that my antivirus was quarantining. I am going to say that it was because server3 required port/ip/something to do with networking and my antivirus was not too happy with this.
+
+**Other:**
+
+Made server file able to change which maze is used via user input.
