@@ -14,6 +14,8 @@ Until we get a file for actually storaging what we have done so I don't forget
 ---------------------------------------------------------------------------
 |6/6/20|10:00pm    |11:00pm   |1 hour    |Was trying to get server to allow which map to run| Turns out I missed the detail about the standard server3 file being used in marking|
 ---------------------------------------------------------------------------
+|8/6/20|10:00am    |10:30am   |0.5 hour  |Allowed user to pick what robot version they want to run|Successful addition|
+---------------------------------------------------------------------------
 
 Installing SFML:
 
