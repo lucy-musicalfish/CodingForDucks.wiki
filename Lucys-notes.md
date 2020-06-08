@@ -17,3 +17,7 @@ Spent around 3 hours trying to get the sfml installed
 deleted the server3 branch that stephen made because there was an issue with it
 
 uploaded the excel sheets for everyone to use to keep track of their logs.
+
+GOT IT WORKING!!!
+
+uninstalled and then reinstalled SFML several times, now it works. Finally. 
