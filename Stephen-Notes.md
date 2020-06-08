@@ -16,6 +16,8 @@ Until we get a file for actually storaging what we have done so I don't forget
 ---------------------------------------------------------------------------
 |8/6/20|10:00am    |10:30am   |0.5 hour  |Allowed user to pick what robot version they want to run|Successful addition|
 ---------------------------------------------------------------------------
+|8/6/20|1.30pm     |2:30pm    |1 hour    |Got a rough core code working | Uploaded the file to the robot-update-0.1 for team|
+---------------------------------------------------------------------------
 
 Installing SFML:
 
