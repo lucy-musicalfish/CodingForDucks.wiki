@@ -10,3 +10,10 @@ Edited some aspects of the plan, because i had missed writing Liams ID number in
 Need to set up an excel log thing to make life easier.
 
 Worked on updating the readme for about 30-40 minutes. Improving the objectives/tasks.
+
+## 8/6/20
+Spent around 3 hours trying to get the sfml installed
+
+deleted the server3 branch that stephen made because there was an issue with it
+
+uploaded the excel sheets for everyone to use to keep track of their logs.
