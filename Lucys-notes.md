@@ -21,3 +21,8 @@ uploaded the excel sheets for everyone to use to keep track of their logs.
 GOT IT WORKING!!!
 
 uninstalled and then reinstalled SFML several times, now it works. Finally. 
+
+## 10/6/20
+Messaged the discord server to tell Liam and Toby to actually start doing work. 
+
+this is my grumpy project manager face >:(
