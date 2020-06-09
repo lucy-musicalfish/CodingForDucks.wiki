@@ -11,3 +11,7 @@
 * Work on completion and make core look good.
 * Make sure everyone is actually keeping track of what they're doing on the wiki...
 * Currently theres only two people doing commits, so that needs to change ASAP.
+
+* Completion is starting to come together
+* copied code from core first to make it work better
+* turns, but not fast enough. 
