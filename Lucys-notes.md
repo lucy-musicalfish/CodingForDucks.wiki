@@ -26,3 +26,10 @@ uninstalled and then reinstalled SFML several times, now it works. Finally.
 Messaged the discord server to tell Liam and Toby to actually start doing work. 
 
 this is my grumpy project manager face >:(
+
+
+Started on completion code
+## IDEAS
+* could it do a 360 turn around, and record wherever it saw white?
+* and then it would think about it, and turn to where it saw lots of white.
+* no white? 180. 
