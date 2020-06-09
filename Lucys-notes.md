@@ -33,6 +33,8 @@ Started on completion code
 * could it do a 360 turn around, and record wherever it saw white?
 * and then it would think about it, and turn to where it saw lots of white.
 * no white? 180. 
-
+***
 * Copied the core code into completion, to give us a starting point
 * trying to figure out how to do this
+***
+* made a pull request and then merged my two branches. First branch wouldn't actually run the robot, new merged branch does
