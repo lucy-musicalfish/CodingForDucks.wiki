@@ -34,4 +34,5 @@ Started on completion code
 * and then it would think about it, and turn to where it saw lots of white.
 * no white? 180. 
 
-Copied the core code into completion, to give us a starting point
+* Copied the core code into completion, to give us a starting point
+* trying to figure out how to do this
