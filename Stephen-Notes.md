@@ -18,6 +18,7 @@ Until we get a file for actually storaging what we have done so I don't forget
 ---------------------------------------------------------------------------
 |8/6/20|1.30pm     |2:30pm    |1 hour    |Got a rough core code working | Uploaded the file to the robot-update-0.1 for team|
 ---------------------------------------------------------------------------
+10/6/20|11:30am    |1:00pm    |2 hours   |
 
 Installing SFML:
 
