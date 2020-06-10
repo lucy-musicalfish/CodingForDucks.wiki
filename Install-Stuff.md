@@ -1,5 +1,4 @@
-**install instructions for Windows:**
-
+**Install Instructions for Windows Using Geany:**
 
 
 Installing SFML and getting AVC Server and Robot working on Windows computer with Geany and MinGW.
@@ -47,7 +46,7 @@ While the server program is still running. Open robot.cpp from AVC_robot in a ne
 
 In our version you need to select which map mode you want (core, completion, or challenge). The robot will then start to move on its own.
 
-**Install Instructions for Linux:**
+**Install Instructions for Linux Using Geany:**
 
 Step 1:
 
@@ -58,4 +57,6 @@ Step 2:
 Download AVC_Linux from the Assignment 3 page and extract it to where you want it. Open up AVC_server folder located inside this file. Open the makefile with Geany. Where it says SFML = PATHFILE. Make the PATHFILE equal the location where you extracted SFML too. In this case: SFML = /home/thessmstep/ENGR101/SMFL-2.5.1 . Do the same for AVC_robot's makefile.
 
 Step 3:
+
+Open server3.cpp and make the file (build, make or just shift + F9). Now execute the file. Now open robot.cpp in a new Geany window. Make robot.cpp and then execute it also. The robot should now be functioning.
 
