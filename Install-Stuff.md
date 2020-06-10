@@ -13,7 +13,7 @@ Go to https://www.sfml-dev.org/download/sfml/2.5.1/ and download the MinGW 64 bi
 
 Step 2:
 
-Extract MinGW 7.3.0 64 bit version to C: drive e.g. C:\mingw64 . Next search "system environment variable" open the window. Click "Environment Variables" button. In System Variables select "Path" and click edit. Click New and add the Path location for mingw64 bin folder e.g. C:\mingw64\bin. Click OK 3 times. We can check that we have installed MinGW correctly. Open powershell and type g++ --version. It should say we have version 7.3.0. If a red error appears try restarting your computer as the new system variable might now be activated yet. Try powershell again with g++ --version and you should see the version shown as 7.3.0. 
+Extract MinGW 7.3.0 64 bit version to C: drive e.g. C:\mingw64 . Next search "system environment variable" open the window. Click "Environment Variables" button. In System Variables select "Path" and click edit. Click New and add the Path location for mingw64 bin folder e.g. C:\mingw64\bin. Click OK 3 times. We can check that we have installed MinGW correctly. Open powershell and type g++ --version. It should say we have version 7.3.0. If a red error appears try restarting your computer as the new system variable might not be activated yet. Try powershell again with g++ --version and you should see the version shown as 7.3.0. 
 
 Step 3:
 
