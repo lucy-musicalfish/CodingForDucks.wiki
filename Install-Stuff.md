@@ -9,7 +9,7 @@ NOTE: So much easier to install SFML and MinGW with a clean install. (Delete any
 
 Step 1:
 
-Go to https://www.sfml-dev.org/download/sfml/2.5.1/ and download the MinGW 64 bit version. Unzip this file into C:\ (If you can't exact here, anywhere is fine. I will explain what to do in later steps). At the same time download the MinGW 7.3.0 version located in the red warning box as these version MUST MATCH in order SFML to work.
+Go to https://www.sfml-dev.org/download/sfml/2.5.1/ and download the MinGW 64 bit version. Unzip this file into C:\ (If you can't exact here, anywhere is fine. I will explain what to do in later steps). At the same time download the MinGW 7.3.0 version located in the red warning box as these version MUST MATCH in order for SFML to work.
 
 Step 2:
 
