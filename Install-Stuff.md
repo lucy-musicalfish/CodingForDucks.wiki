@@ -17,7 +17,7 @@ Extract MinGW 7.3.0 64 bit version to C: drive e.g. C:\mingw64 . Next search "sy
 
 Step 3:
 
-Download the AVC_Win10.zip from the attachments in Assignment 3 page. Extract this to any file location you want E.G. C:\User\Documents\ENGR101\Assignment\Project3\ You will have two folders AVC_robot and AVC_server. Ensure that there are no spaces in the path name you are extracting to.
+Download the AVC_Win10.zip from the attachments in Assignment 3 page. Extract this to any file location you want E.G. C:\User\Documents\ENGR101\Assignment\Project3\ You will have two folders AVC_robot and AVC_server. Ensure that there are no spaces in the path name you are extracting to. Next go to CodingForDucks' github and download robot.cpp and replace robot.cpp in the AVC_robot folder.
 
 Step 4:
 
