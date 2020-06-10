@@ -18,7 +18,10 @@ Until we get a file for actually storaging what we have done so I don't forget
 ---------------------------------------------------------------------------
 |8/6/20|1.30pm     |2:30pm    |1 hour    |Got a rough core code working | Uploaded the file to the robot-update-0.1 for team|
 ---------------------------------------------------------------------------
-10/6/20|11:30am    |1:00pm    |2 hours   |
+10/6/20|11:30am    |1:00pm    |2 hours   |Got linux install instructions working|Can now install on linux systems|
+---------------------------------------------------------------------------
+11/6/20|10:00am    |1:00pm    |2 hours   |Started completion code|Figuring out how to make robot follow line on right or left side|
+---------------------------------------------------------------------------
 
 Installing SFML:
 
