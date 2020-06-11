@@ -62,3 +62,7 @@ I worked on beginning my individual report. Its proving a bit difficult because 
 Reminded team of the need to use the most recent robot version. 
 
 Will go over in the meeting today
+
+Made a plan for todays meeting on the video meeting notes page. 
+
+need to remind team, that one person can be voted out if they're not participating properly
