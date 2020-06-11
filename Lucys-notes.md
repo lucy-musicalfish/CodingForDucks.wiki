@@ -57,3 +57,8 @@ removed the 4 objectives pages from the github wiki - they were obselete, and cl
 All objectives are in the readme file anyway, so if you need a reminder on what to do, look there.
 
 I worked on beginning my individual report. Its proving a bit difficult because surely it must be done after the project is over
+
+## 12/6/20
+Reminded team of the need to use the most recent robot version. 
+
+Will go over in the meeting today
