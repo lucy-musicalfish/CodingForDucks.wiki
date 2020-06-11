@@ -31,7 +31,8 @@ PLAN:
 * DO NOT MERGE ANY BRANCHES. Merges will be made during meetings. Make sure your pull request has a detailed description.
 * I will close pull requests when the version from that request either gets merged, or becomes obselete. 
 * We will most likely not merge anything to the main branch until Monday next week.
-* Keep the number of commits up and high, so that our commits in the last 3 days are not higher than any other day. 
+* Keep the number of commits up and high, so that our commits in the last 3 days are not higher than any other day.
+* Working on one branch at a time: From the issue Commits on Branches.  
 
 
 
