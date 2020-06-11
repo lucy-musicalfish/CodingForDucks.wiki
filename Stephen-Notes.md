@@ -36,3 +36,5 @@ When launching the server3.cpp from geany it would run but then when ctr + c in 
 
 
 Have done the core but the equation for robot turning is a bit off too fast and robot does not turn enough and hits obstacles.
+
+Had width and height around the wrong way for completion was the reason why things were not working correctly...
