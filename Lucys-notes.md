@@ -51,3 +51,7 @@ send how to manage your time document to ?? someone to ask if that is okay for s
 Update the readme if needed.
 
 Begin the individual report - bit weird, because the report looks like its supposed to be written after the project is complete.
+
+removed the 4 objectives pages from the github wiki - they were obselete, and clunky to update.
+
+All objectives are in the readme file anyway, so if you need a reminder on what to do, look there.
