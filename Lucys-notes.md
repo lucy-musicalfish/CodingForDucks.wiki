@@ -38,3 +38,16 @@ Started on completion code
 * trying to figure out how to do this
 ***
 * made a pull request and then merged my two branches. First branch wouldn't actually run the robot, new merged branch does
+
+## 11/6/20
+Wrote up my how to manage your time document. 
+
+need to improve the notes from yesterdays meeting, and check that everything in the plan is still up to date.
+
+check that everyone is using the excel logs.
+
+send how to manage your time document to ?? someone to ask if that is okay for submission. 
+
+Update the readme if needed.
+
+Begin the individual report - bit weird, because the report looks like its supposed to be written after the project is complete.
