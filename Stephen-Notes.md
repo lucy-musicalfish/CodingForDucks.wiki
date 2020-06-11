@@ -35,6 +35,13 @@ So long as we have the SFML downloaded from website for our bit verson and geany
 When launching the server3.cpp from geany it would run but then when ctr + c in terminal window. The server3.exe would disappear. Turns out the antivirus I have installed was auto-quarantining the server3.exe file. This lead to geany being unable to create a new file with the same name. I solved this by going into my antivirus and restoring and adding an exception for server3.exe. This is the only file that my antivirus was quarantining. I am going to say that it was because server3 required port/ip/something to do with networking and my antivirus was not too happy with this.
 
 
-Have done the core but the equation for robot turning is a bit off too fast and robot does not turn enough and hits obstacles.
+**Core Notes**
+Have done the core but the equation for robot turning is a bit off. Too fast and robot does not turn enough and hits obstacles. Created a github issue so one of my team mates can solve it.
 
-Had width and height around the wrong way for completion was the reason why things were not working correctly...
+**Completion Notes**
+Downloaded Lucy's robot.cpp code with start on completion. 
+
+When calculating the half array size for stored white bits to determined how centered the white is. Turns out I had the width and height round the wrong way. So I had 2*width + height where it should have been 2*height + width.
+Have not created functions of the code yet. Just wanted to get it done (Not done yet). Will put an issue on Github so that my teammates can improve code and turn it into functions. To obey the 80 ; limit and to reduce repetition of code.
+Still need to get robot to determine which direction to go when white line is presented to it.
+
