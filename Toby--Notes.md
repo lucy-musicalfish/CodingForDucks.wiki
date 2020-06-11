@@ -13,4 +13,6 @@ My Role: Test, Bug Fix, Suggest Improvements, Adding Commits to Github
 ***
 10th June 10:00 to 10:30: Attempted to run AVC Project Files successfully, found 'missing' file: 'libstdc++-6.dll', wasn't actually missing but Geany had found a copy of the file in my Downloads folder and was attempting to use that file instead of the one in my AVC_Robot and AVC_Server folders, deleted copy and program ran without issue.
 ***
-10th June: 10:30 to  :  Downloaded current version of robot.cpp from Github to begin testing.
+10th June: 10:30 to 10:45: Downloaded current version of robot.cpp from Github to begin testing.
+***
+12th June: 11:00 to  : Test and improve Core code of robot.cpp
