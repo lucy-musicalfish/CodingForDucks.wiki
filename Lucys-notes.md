@@ -55,3 +55,5 @@ Begin the individual report - bit weird, because the report looks like its suppo
 removed the 4 objectives pages from the github wiki - they were obselete, and clunky to update.
 
 All objectives are in the readme file anyway, so if you need a reminder on what to do, look there.
+
+I worked on beginning my individual report. Its proving a bit difficult because surely it must be done after the project is over
