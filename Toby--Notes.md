@@ -16,3 +16,5 @@ My Role: Test, Bug Fix, Suggest Improvements, Adding Commits to Github
 10th June: 10:30 to 10:45: Downloaded current version of robot.cpp from Github to begin testing.
 ***
 12th June: 11:00 to 11:30 : Added and changed comments for robot.cpp
+***
+12th June 11:30 to  : Began writing Individual Report
