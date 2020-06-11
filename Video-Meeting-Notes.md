@@ -17,9 +17,21 @@ Lucy to make excel spreadsheets and post it so everyone can see them.
 Liam: Haven't touched the github. Indiv log. Nothing so far. waiting to finish code. 
 Toby: Started writing report, saw github notes, downloaded the core code off the github. no changes to it yet. 
 Stephen: written core code, few things need updating. today updated install instructions.
-Lucy: made 
+Lucy: updated github, made some changes to the way this runs. Created the excel logs. worked on a bit of code. 
 
 reminded them that this is a team project.
+
+## 12 June 2020
+PLAN:
+* Discuss where everyone is at. 
+* Talk about changes to the way github is run - How to title your branch, what to write in your pull request
+* Using the issues function to demonstrate collaborative discussions. Please make an issue everytime you change something
+* Which version to use on your branch - refer to my issue i made about the names. 
+* PLEASE DO NOT CLOSE ISSUES. Comment on them, but do not close them.
+* DO NOT MERGE ANY BRANCHES. Merges will be made during meetings. Make sure your pull request has a detailed description.
+* I will close pull requests when the version from that request either gets merged, or becomes obselete. 
+* We will most likely not merge anything to the main branch until Monday next week.
+* Keep the number of commits up and high, so that our commits in the last 3 days are not higher than any other day. 
 
 
 
