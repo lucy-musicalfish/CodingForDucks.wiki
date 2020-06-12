@@ -13,4 +13,8 @@ My Role: Test, Bug Fix, Suggest Improvements, Adding Commits to Github
 ***
 10th June 10:00 to 10:30: Attempted to run AVC Project Files successfully, found 'missing' file: 'libstdc++-6.dll', wasn't actually missing but Geany had found a copy of the file in my Downloads folder and was attempting to use that file instead of the one in my AVC_Robot and AVC_Server folders, deleted copy and program ran without issue.
 ***
-12th June 13:45 to : Began writing Completion code, aiming to finish today.
+12th June 13:45 to 19:30 Began adding to Completion code, aiming to finish today.
+***
+12th June 20:00 to  : Continued trying adding to Completion code, came up with ideas for improving Completion but couldn't implement, mainly due to lack of skill with c++). Updated Github Issues Branch with ideas.
+(Additional Note: Had help from tutor from 17:15 to 19:30 and 20:00 to 20:45)
+***
