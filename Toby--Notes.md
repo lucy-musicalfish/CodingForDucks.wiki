@@ -15,6 +15,6 @@ My Role: Test, Bug Fix, Suggest Improvements, Adding Commits to Github
 ***
 12th June 13:45 to 19:30 Began adding to Completion code, aiming to finish today.
 ***
-12th June 20:00 to  : Continued trying adding to Completion code, came up with ideas for improving Completion but couldn't implement, mainly due to lack of skill with c++). Updated Github Issues Branch with ideas.
+12th June 20:00 to  : Continued trying to add to Completion code, came up with ideas for improving Completion but couldn't implement, mainly due to lack of skill with c++). Updated Github Issues Branch with ideas.
 (Additional Note: Had help from tutor from 17:15 to 19:30 and 20:00 to 20:45)
 ***
