@@ -33,6 +33,8 @@ PLAN:
 * We will most likely not merge anything to the main branch until Monday next week.
 * Keep the number of commits up and high, so that our commits in the last 3 days are not higher than any other day.
 * Working on one branch at a time: From the issue Commits on Branches.  
+* Discussing the contributions of each team member
+* time to discuss stealing work off other team mates and claiming it as your own
 
 
 
