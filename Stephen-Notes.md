@@ -1,12 +1,10 @@
-Work time is kept in my excel spread sheet now that is avaliable.
+Work time is kept in my excel spread sheet now that is available.
 
-
-Installing SFML:
+**Installing SFML:**
 
 Trial and error. Found that avc_server and avc_robot had everything you needed to run the thing AAAAAAAHHHHH.
 
 So long as we have the SFML downloaded from website for our bit verson and geany and mingw we are fine. Don't need to copy SFML **dll** files to folder. Just ensure that SFML is in C: else need to change make file DIR to that location.
-
 
 **REASONS WHY SERVER3.CPP DID NOT WORK:**
 
@@ -14,9 +12,11 @@ When launching the server3.cpp from geany it would run but then when ctr + c in 
 
 
 **Core Notes**
+
 Have done the core but the equation for robot turning is a bit off. Too fast and robot does not turn enough and hits obstacles. Created a github issue so one of my team mates can solve it.
 
 **Completion Notes**
+
 Downloaded Lucy's robot.cpp code with start on completion. 
 
 When calculating the half array size for stored white bits to determined how centered the white is. Turns out I had the width and height round the wrong way. So I had 2*width + height where it should have been 2*height + width.
@@ -25,6 +25,7 @@ Still need to get robot to determine which direction to go when white line is pr
 
 
 **Getting Core Equation to work**
+
 Rewatched Arthur's lecture 15/16 videos. Found the equation. Added to code. Works great. Thanks Arthur! Uploaded code to github. Did some testing too and found best match. Robot selected row may need to be changed to cameraView.height- 10 so it will also see the 10th row in front no matter the cameraView size.
 
 **Change how our robot looks**
