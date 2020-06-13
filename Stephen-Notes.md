@@ -26,3 +26,7 @@ Still need to get robot to determine which direction to go when white line is pr
 
 **Getting Core Equation to work**
 Rewatched Arthur's lecture 15/16 videos. Found the equation. Added to code. Works great. Thanks Arthur! Uploaded code to github. Did some testing too and found best match. Robot selected row may need to be changed to cameraView.height- 10 so it will also see the 10th row in front no matter the cameraView size.
+
+**Change how our robot looks**
+
+I made the robot look like a duck. I know that tutors use base version of server3.cpp but hopefully we can get them to download our version. I DID NOT change the x,y coords of the robot at all. Wilson still needs to get through the maze without cheating.
