@@ -65,4 +65,6 @@ Will go over in the meeting today
 
 Made a plan for todays meeting on the video meeting notes page. 
 
-need to remind team, that one person can be voted out if they're not participating properly
+## 13/6/20
+Made branch Lucy-Robot-Completion-v.0.5 . This contains the core code of v.0.2 , and the completion code of v.0.4 . Completion code doesnt work still, but this new branch makes it easier to know that if we run out of time to improve the core algorithm, we will still have been working on a version that did contain a core algorithm that worked, even if that algorithm isn't perfect, and doesn't work at high speeds.
+
