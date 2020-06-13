@@ -18,3 +18,4 @@ My Role: Test, Bug Fix, Suggest Improvements, Adding Commits to Github
 12th June 20:00 to  21:00: Continued trying to add to Completion code, came up with ideas for improving Completion but couldn't implement, mainly due to lack of skill with c++). Updated Github Issues Branch with ideas.
 (Additional Note: Had help from tutor from 17:15 to 19:00 and 20:00 to 20:45)
 ***
+13th June 11:00 to 12:00: Spent some more time trying to add to Completion code, tried to move the detection area for white pixels closer to the robot, to stop the robot from cutting corners and coming up on the first T-junction on an angle, but couldn't implement. Planning on working on Completion further later today with Liam.
