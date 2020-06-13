@@ -68,3 +68,5 @@ Made a plan for todays meeting on the video meeting notes page.
 ## 13/6/20
 Made branch Lucy-Robot-Completion-v.0.5 . This contains the core code of v.0.2 , and the completion code of v.0.4 . Completion code doesnt work still, but this new branch makes it easier to know that if we run out of time to improve the core algorithm, we will still have been working on a version that did contain a core algorithm that worked, even if that algorithm isn't perfect, and doesn't work at high speeds.
 
+Put the most recent install instructions into the readme file. Made an issue with this weeks objectives in it. 
+
