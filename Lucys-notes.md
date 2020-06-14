@@ -70,3 +70,6 @@ Made branch Lucy-Robot-Completion-v.0.5 . This contains the core code of v.0.2 ,
 
 Put the most recent install instructions into the readme file. Made an issue with this weeks objectives in it. 
 
+## 15/6/20
+Updated the readme, added some stuff to the master file
+
