@@ -43,5 +43,6 @@ PLAN:
 * Get stephen to write code during the meeting, and make a branch for the meeting.
 * discuss how everyone is going on their logs
 * See if we can get challenge done today, to make sure commits aren't too high in the last few days. 
+* Discuss the 80 operator limit
 
 
