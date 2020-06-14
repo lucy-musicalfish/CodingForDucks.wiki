@@ -36,5 +36,12 @@ PLAN:
 * Discussing the contributions of each team member
 * time to discuss stealing work off other team mates and claiming it as your own
 
+## 15 June 2020
+PLAN:
+* Challenge - talk about wall follower algorithm 
+* ask Arthur about wall follower algorithm - does it have to follow left and right?
+* Get stephen to write code during the meeting, and make a branch for the meeting.
+* discuss how everyone is going on their logs
+* See if we can get challenge done today, to make sure commits aren't too high in the last few days. 
 
 
