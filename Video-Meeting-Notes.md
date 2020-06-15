@@ -45,4 +45,7 @@ PLAN:
 * See if we can get challenge done today, to make sure commits aren't too high in the last few days. 
 * Discuss the 80 operator limit
 
+NOTES:
+* Wifi went kaput
+
 
