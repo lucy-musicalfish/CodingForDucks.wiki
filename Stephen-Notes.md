@@ -36,3 +36,5 @@ I made the robot look like a duck. I know that tutors use base version of server
 Got the robot to turn round first two corners but not stuck on U turn. Had an issue of turn speed too fast so robot caught the next wall and kept turning. Fixed by turning turn speed down. Tried making it so when robot only had right way it turned left but this made it get stuck in a left right left right run sequence forever... 
 
 changed the robot to detect red on each side. If there is red in front of it then it should turn in a direction that does not have red on the left or right. If red on all three sides then do a U-turn. 
+
+Got rid of that plan and started a new with robot only checking left and front. Then found the sleep function which made turning round the left U bend so much easier. Challenge now fully works.
